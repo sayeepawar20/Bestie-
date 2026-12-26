@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Guddu 🎂</title>
+  <style>
+    :root {
+      --baby-pink: #fde8f0;
+      --baby-purple: #efe8ff;
+      --baby-green: #e7f8ee;
+      --baby-blue: #e6f2ff;
+      --accent-plum: #6d597a;
+      --accent-rose: #9d5c76;
+      --accent-teal: #3f7280;
+      --text-dark: #3a3542;
+      --card-bg: rgba(255, 255, 255, 0.88);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Georgia', 'Times New Roman', serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, var(--baby-pink), var(--baby-purple), var(--baby-blue), var(--baby-green));
+      color: var(--text-dark);
+      min-height: 100vh;
+      padding: 2rem 1rem 3.5rem;
+      line-height: 1.75;
+    }
+
+    .container {
+      max-width: 740px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 22px;
+      padding: 2rem 1.6rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 10px 28px rgba(109, 89, 122, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.95);
+      text-align: center;
+    }
+
+    .date-badge {
+      display: inline-block;
+      background: var(--baby-green);
+      color: var(--accent-teal);
+      padding: 0.4rem 1.1rem;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+      border: 1px solid #ccebd8;
+    }
+
+    h1 {
+      font-size: 2.15rem;
+      color: var(--accent-rose);
+      margin-bottom: 0.4rem;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      color: var(--accent-plum);
+      margin-bottom: 0.9rem;
+      text-align: left;
+    }
+
+    .subtitle {
+      font-size: 1.15rem;
+      color: var(--accent-plum);
+      font-style: italic;
+      margin-bottom: 1.2rem;
+    }
+
+    .message-box {
+      background: var(--baby-blue);
+      border-radius: 16px;
+      padding: 1.35rem;
+      margin: 1rem 0 1.4rem;
+      text-align: left;
+      border: 1px solid #d4e8ff;
+    }
+
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.9rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .mini-box {
+      padding: 1rem;
+      border-radius: 14px;
+      font-size: 0.95rem;
+    }
+
+    .box-pink {
+      background: var(--baby-pink);
+      border: 1px solid #f8d4e2;
+    }
+
+    .box-purple {
+      background: var(--baby-purple);
+      border: 1px solid #dfd4fc;
+    }
+
+    .box-green {
+      background: var(--baby-green);
+      border: 1px solid #ccebd8;
+    }
+
+    .box-blue {
+      background: var(--baby-blue);
+      border: 1px solid #d4e8ff;
+    }
+
+    .extra-section {
+      text-align: left;
+      margin-top: 1.3rem;
+      padding: 1.25rem;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid #ece6f8;
+    }
+
+    .points-list {
+      list-style: none;
+      display: grid;
+      gap: 0.65rem;
+      margin-top: 0.5rem;
+    }
+
+    .points-list li {
+      padding: 0.75rem 0.95rem;
+      border-radius: 12px;
+      font-size: 0.96rem;
+    }
+
+    .points-list li:nth-child(1) {
+      background: var(--baby-pink);
+    }
+
+    .points-list li:nth-child(2) {
+      background: var(--baby-blue);
+    }
+
+    .points-list li:nth-child(3) {
+      background: var(--baby-green);
+    }
+
+    .points-list li:nth-child(4) {
+      background: var(--baby-purple);
+    }
+
+    .points-list li:nth-child(5) {
+      background: var(--baby-pink);
+    }
+
+    .classic-prompt {
+      background: var(--baby-purple);
+      border: 1px solid #dfd4fc;
+      border-radius: 18px;
+      padding: 1.6rem 1.2rem;
+      margin-top: 1.5rem;
+    }
+
+    .classic-question {
+      font-size: 1.2rem;
+      color: var(--accent-plum);
+      margin-bottom: 1.2rem;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    button {
+      padding: 0.65rem 1.6rem;
+      font-size: 1rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-yes {
+      background: var(--baby-green);
+      color: var(--accent-teal);
+      border: 1px solid #9ac9ad;
+      font-weight: bold;
+    }
+
+    .btn-no {
+      background: var(--baby-pink);
+      color: var(--accent-rose);
+      border: 1px solid #e3b3c6;
+      font-weight: bold;
+    }
+
+    .reply-text {
+      margin-top: 1.1rem;
+      font-size: 1rem;
+      color: var(--text-dark);
+      min-height: 1.5rem;
+    }
+
+    @media (max-width: 520px) {
+      h1 {
+        font-size: 1.75rem;
+      }
+
+      .card {
+        padding: 1.4rem 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="date-badge">🗓️ Birthday: 27 December 🎂</div>
+      <h1>Happy Birthday, Guddu! 🎂</h1>
+      <p class="subtitle">Celebrating a truly precious friend on 27 December ✨</p>
+
+      <div class="message-box">
+        <p>
+          Happy Birthday, Guddu! Your birthday is on <strong>27 December</strong>, and today is all
+          about celebrating how sweet, kind, and wonderful you are. Thank you for always being so
+          helpful whenever I needed support—having you as one of my best friends is genuinely a
+          precious gift.
+        </p>
+      </div>
+
+      <div class="highlights">
+        <div class="mini-box box-pink">
+          <strong>🎂 Birthday</strong><br />
+          27 December
+        </div>
+        <div class="mini-box box-purple">
+          <strong>🌸 Friend</strong><br />
+          One of my best friends
+        </div>
+        <div class="mini-box box-green">
+          <strong>🎁 Precious Gift</strong><br />
+          Always there to help
+        </div>
+        <div class="mini-box box-blue">
+          <strong>✨ Nature</strong><br />
+          Sweet & genuinely good
+        </div>
+      </div>
+
+      <div class="extra-section">
+        <h2>Why You Mean So Much, Guddu 🌷</h2>
+        <ul class="points-list">
+          <li>🌸 <strong>So Sweet & Lovely:</strong> You bring warmth, kindness, and gentle cheer wherever you go.</li>
+          <li>🤝 <strong>Always Helpful:</strong> You helped me out so much when I needed it, and I truly appreciate that.</li>
+          <li>💫 <strong>One of My Best Friends:</strong> Real, caring friendship like yours is rare and special.</li>
+          <li>🎁 <strong>A Precious Gift:</strong> Having a friend as good as you is something I value deeply.</li>
+          <li>🎂 <strong>Wishes for 27 December & Beyond:</strong> May happiness, peace, and success stay with you always.</li>
+        </ul>
+      </div>
+
+      <div class="classic-prompt">
+        <p class="classic-question">
+          “Pray tell, did you like my effort?” 🕯️
+        </p>
+        <div class="btn-group">
+          <button class="btn-yes" onclick="chooseOption('yes')">Yes</button>
+          <button class="btn-no" onclick="chooseOption('no')">No</button>
+        </div>
+        <p class="reply-text" id="replyBox"></p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function chooseOption(choice) {
+      const replyBox = document.getElementById('replyBox');
+      if (choice === 'yes') {
+        replyBox.textContent = '“Rightly so—your kind words make this humble effort feel truly worthwhile. Happy Birthday once more, Guddu!” 🎂✨';
+      } else {
+        replyBox.textContent = '“Fair enough, good friend—honest feedback is always welcome. Wishing you a bright and joyful birthday nonetheless!” 🎈';
+      }
+    }
+  </script>
+</body>
+</html>
